@@ -1,0 +1,31 @@
+Bấm C trong trận, chọn DroidCam Video hoặc camera thực rồi nhấn Kết nối. Nhấn Đổi camera để đổi nguồn. Nếu chỉ có OBS Virtual Camera, kiểm tra DroidCam Client đã có hình và mở lại trình duyệt.
+
+CHIẾN BINH KHÔNG GIAN • PHI ĐỘI 07
+
+CHẠY TRÊN WINDOWS
+Mở CBKG_Camera.html bằng Chrome hoặc Edge nếu bạn dùng bản chơi ngay.
+Nếu dùng ZIP, giải nén và mở CHOI_GAME.bat (cần Python 3), giữ cửa sổ lệnh mở trong lúc chơi. Hoặc mở thư mục CBKG_Camera trong VS Code, chuột phải index.html và chọn Open with Live Server. Bản mã nguồn cần chạy từ localhost để tải mô hình đi kèm. Không cần cài gói Python.
+Bản lưu riêng cbkg_01. Để chuyển từ Thiên Vực, mở bản cũ, bấm Esc > Xuất bản lưu. Trong menu mới, chọn Nhập bản lưu và chọn file JSON. Nếu hai bản dùng chung kho lưu, game tự tìm bản cũ khi chưa có nhân vật mới.
+
+ĐIỀU KHIỂN TAY
+Chọn Webcam hai tay ở menu trước khi tạo hoặc tiếp tục nhân vật. Bạn cũng có thể vào bằng bàn phím và nhấn C trong trận. Cho phép dùng camera. Game chạy mô hình tại máy, không yêu cầu micro, không lưu hay gửi hình webcam.
+Đặt webcam ngang tầm mặt, đứng đủ xa để thấy rõ hai bàn tay. Đặt mỗi tay ở giữa một nửa của khung gương. Xòe các ngón, giữ yên 1,2 giây và giữ tiếp qua 3–2–1. Trận đấu dừng trong lúc căn tay.
+Dịch tay trái khỏi khung trắng để chạy sang trái/phải, bay lên/hạ xuống. Đưa về giữa để dừng.
+Tay phải xòe để nghỉ. Nắm để đánh. Chữ V để bắn plasma. Chỉ giơ ngón trỏ 0,65 giây để hóa thân. Giơ trỏ, giữa và áp út khoảng nửa giây để tương tác với NPC, rương hoặc cổng. Xòe lại sau khi mất dấu hay vừa hóa thân.
+Nút Căn lại đặt lại tâm di chuyển. Nhấn C để tắt camera và tiếp tục bằng bàn phím. Chuyển tab sẽ ngắt camera. Dùng chuột để chọn các mục trong hội thoại và cửa hàng.
+Nếu không thấy ảnh, kiểm tra quyền camera của Windows và trình duyệt, đóng ứng dụng khác dùng webcam, bật tăng tốc đồ họa và dùng trình duyệt hỗ trợ WebGL.
+
+NHIỆM VỤ
+Gặp chỉ huy Vân để nhận nhiệm vụ. Hạ đủ quái trong vùng, sau đó hạ boss và đến cổng sao bên phải. Bốn vùng gồm Trạm Orion, Vành đai Vega, Lõi Helios và Tinh vân Nova.
+Đến gần Mộc An mua bán, gặp Thiết Sơn rèn đồ. Nhận thêm 1 tiềm năng sau mỗi 55 sức mạnh. 600 sức mạnh mở chưởng ba tia. 3 món cùng bộ tăng 20 KI, 5 món tăng 15% công.
+
+BÀN PHÍM
+A/D chạy, W/S bay/hạ, Space nhảy. J đánh, K bắn, L hóa thân, Q lướt, H hồi máu.
+F tương tác, T trang bị, B túi đồ, U huấn luyện, R tự luyện, M bản đồ, Esc tạm dừng.
+C webcam, V âm thanh. Nhạc phát sau thao tác đầu tiên. Menu 112 BPM, khám phá 136 BPM, chiến đấu 156 BPM, boss 172 BPM. Chỉnh riêng tổng, hiệu ứng, nhạc nền.
+
+KIỂM THỬ
+node test.cjs
+node test-camera.cjs
+node test-audio.cjs
+Các bài thử dùng dữ liệu mô phỏng. Thư viện và mô hình @mediapipe/hands 0.4.1675469240 của Google được phân phối theo Apache 2.0, xem hands/LICENSE.txt.

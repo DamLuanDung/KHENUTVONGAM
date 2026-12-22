@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Chiến Binh Không Gian</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<canvas width="1200" height="675"></canvas>
+<div id="camTip" hidden></div><nav><button id="cameraButton" onclick="toggleCamera()">C · Webcam</button><button onclick="gear()">T · Trang bị</button><button onclick="bag()">B · Túi đồ</button><button onclick="upgrade()">U · Huấn luyện</button><button onclick="atlas()">M · Bản đồ</button><button onclick="menu()">☰</button></nav>
+<footer><div id="move"></div><div id="skills"></div></footer>
+<button id="act" onclick="interact()"></button>
+<section><article></article></section>
+<input type="file" hidden accept=".json">
+</main>
+<aside id="preview" hidden>
+<header>ĐIỀU KHIỂN TAY</header>
+<div id="sourceName"></div><div id="mirror"><video id="feed" autoplay muted playsinline></video><canvas id="marks" width="320" height="240"></canvas></div>
+<div id="camStatus"></div>
+<p><b>Tay trái</b> · Dịch sang trái, phải, lên hoặc xuống để chạy, bay, hạ.</p>
+<p><b>Tay phải</b><br>Xòe tay · Nghỉ<br>Nắm tay · Đánh<br>Chữ V · Chưởng<br>Ba ngón · Tương tác<br>Chỉ ngón trỏ 0,65 giây · Hóa thân</p>
+<button onclick="calibrate()">Căn lại</button><button onclick="pickCamera()">Đổi camera</button><button onclick="stopCamera()">Tắt cam</button>
+</aside>
+<script src="gear.js"></script>
+<script src="game.js"></script>
+<script src="sound.js"></script>
+<script src="art.js"></script>
+<script src="camera.js"></script>
+<script src="ui.js"></script>
+</html>
